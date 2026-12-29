@@ -1,0 +1,12 @@
+[
+  { "id": "rode-bliksem", "naam": "Rode Bliksem", "kleur": "#EA3323", "topsnelheid": 0.30, "versnelling": 0.25, "wendbaarheid": 120,
+    "beschrijving": "Allrounder: goed in alles, slecht in niets.", "model": "rode-bliksem.glb", "lengte": 0.07 },
+  { "id": "blauwe-storm", "naam": "Blauwe Storm", "kleur": "#1F6FEB", "topsnelheid": 0.40, "versnelling": 0.30, "wendbaarheid": 95,
+    "beschrijving": "Superspeed op de rechte stukken, maar moeilijk te sturen.", "model": "blauwe-storm.glb", "lengte": 0.07 },
+  { "id": "groene-mamba", "naam": "Groene Mamba", "kleur": "#2EA043", "topsnelheid": 0.24, "versnelling": 0.22, "wendbaarheid": 150,
+    "beschrijving": "Klein en wendbaar: perfect voor bochtige circuits.", "model": "groene-mamba.glb", "lengte": 0.07 },
+  { "id": "gele-hommel", "naam": "Gele Hommel", "kleur": "#F2C200", "topsnelheid": 0.27, "versnelling": 0.35, "wendbaarheid": 110,
+    "beschrijving": "Trekt razendsnel op na elke bocht.", "model": "gele-hommel.glb", "lengte": 0.07 },
+  { "id": "zwarte-panter", "naam": "Zwarte Panter", "kleur": "#2B2B33", "topsnelheid": 0.34, "versnelling": 0.27, "wendbaarheid": 108,
+    "beschrijving": "Snel en stabiel, voor wie het circuit kent.", "model": "zwarte-panter.glb", "lengte": 0.07 }
+]
